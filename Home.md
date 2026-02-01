@@ -78,5 +78,5 @@ Ce projet est sous licence MIT.
 ## 📞 Contact
 
 - **Auteur** : Belgacem Dawser
-- **Email** : [votre-email]
+- **Email** : dawserbelgacem122@gmail.com
 - **GitHub** : [@doosr](https://github.com/doosr)
